@@ -1,0 +1,6 @@
+{
+  "bb_sync_version": "1.0",
+  "name": "QuickEarn",
+  "git_remote": "git@github.com:YOUR_GITHUB_USERNAME/quickearn01-bot.git",
+  "csv_url": ""
+}
